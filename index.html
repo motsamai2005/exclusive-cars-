@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Cars Website</title>
+
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><img src="download.webp" width="70" height="70"> Luxury </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="About US.html" class="nav-link">About US</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="Contact us.html" class="nav-link">Contact us</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                </div>
+        </div>
+    
+    </nav>
+
+<div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-size:50px">Exclusive cars </h1>
+    <p>Car content of all times</p>
+    <button>more</button>
+  </div>
+</div>
+
+
+
+
+<div class="grid">
+            <div class="items">
+                <h3>BMW</h3>
+                <p>We have an exclusive BMW with a 300 horse power with a stunning 2liter twin turbo</p><img src="gusheshe.webp" style="width:100%" width="600"></div>
+        
+            
+            <div class="items">
+                <h3>Mercedes-Benz</h3>
+                <p>We have an exclusive Mercedes-Benz G-wagon with a 300horse power and a twin turbo engine</p><img src="G-wagon.webp" style="width:100%"></div>
+            
+            
+            <div class="items">
+                <h3>Audi</h3>
+                <p>We have an exclusive Audi with a fibre and leather interior and exclusive headlight display</p><img src="audi.webp" style="width:100%"></div>
+            
+            
+            <div class="items">
+                <h3>Ferrari</h3>
+                <p>We have an exclusive Ferrari with a fibre interior and heater seats with a v-16 engine</p><img src="ferrari.webp" style="width:100%"></div>
+            </div>
+            
+         <script>
+        
+        // Mobile menu toggle functionality
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+
+   
+
+
+</body>
+
+
+</html>

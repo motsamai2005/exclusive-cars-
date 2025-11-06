@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title></title>
+</head>
+
+<body>
+<header>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><img src="download.webp" width="70" height="70">OUR SERVICES </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="About US.html" class="nav-link">About US</a></li>
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="Contact us.html" class="nav-link">Contact us</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                </div>
+        </div>
+    
+    </nav>
+  </header>
+  <h1>Our Services</h1>
+
+  <div class="service-container">
+    <div class="service-card">
+      <div class="service-title">Automotive repair </div>
+      <div class="service-description">
+        We provide secure and sustainable solutions for car repair ensuring all cars are in a safe state of usage.
+      <img src="repair.jpeg" width="300"></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-title">Tyre installations and suspension</div>
+      <div class="service-description">
+        While still making sure that our customers comfortability is our priority we also offer tyre installation of a higher quality ,we also have a suspension installation for better comfortability and duration on bad road conditions .
+      <img src="tyre.webp"></div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-title">Panel beating </div>
+      <div class="service-description">
+        It is at our outmost previlage to make sure our customer happiness is our previllage we also have a pannel beating for our customer to have best painting of all times.
+        <img src="pannel.webp">
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+  
+<script>
+        
+        // Mobile menu toggle functionality
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

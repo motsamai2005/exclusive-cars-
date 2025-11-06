@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title></title>
+</head>
+<body>
+	<header class="navbar">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><img src="download.webp" width="70" height="70"> ABOUT US </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="Contact us.html" class="nav-link">Contact us</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+                </div>
+        </div>
+    
+    </nav>
+
+  </header>
+<div class="grid">
+            <div class="item1">
+                <h3>Our Service</h3>
+                <p>We have a range of cars and different varieties of cars below I will take you through our online showroom </p><br><p>we also have picture to take yo through an experince of luxury</p><br><img src="gusheshe.webp" style="width:100%" width="600"></div>
+        
+            
+            <div class="item1">
+                <h3>Mercedes-Benz</h3>
+                <p>We also have a automotive repair shop </p><img src="repair.jpeg" style="width:100%"></div>
+            
+            
+    
+
+  <footer>
+    <div class="container">
+      © 2025 AutoDrive — Learn more about models, technology, and responsible driving.
+    </div>
+  </footer>
+  <script>
+        
+        // Mobile menu toggle functionality
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
